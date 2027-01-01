@@ -1,0 +1,7 @@
+{
+  "name": "Ugla Preprod Test",
+  "description": "Test pool: Amaru block producer, relays in Germany and Canada",
+  "ticker": "UGLA",
+  "homepage": "https://nattuglan.github.io/pool/",
+  "extended": "https://nattuglan.github.io/pool/ugla-extended.json"
+}
