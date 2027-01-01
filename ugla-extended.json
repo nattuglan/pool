@@ -1,0 +1,14 @@
+{
+  "info": {
+    "url_png_icon_64x64": "https://nattuglan.github.io/pool/ugla-icon-64.png",
+    "url_png_logo": "https://nattuglan.github.io/pool/ugla-logo-512.png",
+    "location": "Europe",
+    "social": {
+      "github_handle": "nattuglan"
+    },
+    "about": {
+      "me": "Independent, hobby-run pool supporting Cardano decentralisation. Run by a night owl.",
+      "server": "Amaru block producer on own hardware, Amaru relays in Germany and Canada, Haskell cardano-node as standby."
+    }
+  }
+}

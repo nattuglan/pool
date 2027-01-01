@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ugla · UGLA · Cardano stake pool</title>
+<meta name="description" content="Ugla (UGLA) – an independent Cardano stake pool running the Amaru node, run as a hobby to support decentralisation.">
+<style>
+  :root {
+    --bg: #f7f5f0; --fg: #23211d; --muted: #6b665c; --line: #ddd8cc; --accent: #8a5a1f; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171c; --fg: #e8e4da; --muted: #9a958a; --line: #2c2f37; --accent: #d9a45b; --card: #1c1f26; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 24px 40px; }
+  header { display: flex; align-items: center; gap: 18px; margin-bottom: 36px; }
+  header svg { width: 64px; height: 64px; flex: none; }
+  h1 { margin: 0; font-size: 2rem; letter-spacing: 0.02em; }
+  .ticker { color: var(--muted); font-size: 0.95rem; letter-spacing: 0.15em; }
+  h2 { font-size: 1.05rem; margin: 36px 0 10px; color: var(--accent); letter-spacing: 0.04em; }
+  p { margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  td { padding: 9px 14px; border-top: 1px solid var(--line); vertical-align: top; }
+  tr:first-child td { border-top: none; }
+  td:first-child { color: var(--muted); width: 38%; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85em; word-break: break-all; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <!-- Simple owl mark -->
+    <svg viewBox="0 0 64 64" role="img" aria-label="Owl">
+      <path d="M12 14 L22 22 L32 18 L42 22 L52 14 L50 40 C48 52 40 58 32 58 C24 58 16 52 14 40 Z"
+            fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="24" cy="33" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="40" cy="33" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="24" cy="33" r="2.5" fill="currentColor"/>
+      <circle cx="40" cy="33" r="2.5" fill="currentColor"/>
+      <path d="M32 40 L29 44 L32 47 L35 44 Z" fill="currentColor"/>
+    </svg>
+    <div>
+      <h1>Ugla</h1>
+      <div class="ticker">UGLA · CARDANO STAKE POOL</div>
+    </div>
+  </header>
+
+  <p>Ugla (Old Norse for <em>owl</em>) is an independent Cardano stake pool. It runs
+  <a href="https://amaru.global/">Amaru</a>, the Rust-based Cardano node, to add client
+  diversity to the network.</p>
+  <p>The pool is run as a hobby, to support the decentralisation of Cardano. There is no
+  marketing and no chasing of delegators – if you choose to delegate, you are very welcome.</p>
+
+  <h2>Status</h2>
+  <p>Currently being tested on the <strong>preprod</strong> testnet. Mainnet registration is
+  planned for 2027, once block production with Amaru has been proven on preprod.</p>
+
+  <h2>Setup</h2>
+  <ul>
+    <li>Block producer: Amaru, on own hardware</li>
+    <li>Relays: Amaru, in Germany and Canada, at two different providers</li>
+    <li>Standby: Haskell cardano-node, ready as fallback</li>
+  </ul>
+
+  <h2>Pool details</h2>
+  <table>
+    <tr><td>Ticker</td><td>UGLA</td></tr>
+    <tr><td>Mainnet pool ID</td><td>to be published at registration</td></tr>
+    <tr><td>Preprod pool ID</td><td><code>pool1dvezme2fc9jqmdzu33mejkl83uumyfauadfe0nrrrv4vscykvpz</code></td></tr>
+    <tr><td>Planned fixed fee</td><td>170 ADA (network minimum)</td></tr>
+    <tr><td>Planned margin</td><td>1%</td></tr>
+  </table>
+
+  <footer>
+    Run by a night owl. · <a href="https://github.com/nattuglan/pool">github.com/nattuglan/pool</a>
+  </footer>
+
+</main>
+</body>
+</html>
