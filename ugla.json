@@ -1,0 +1,7 @@
+{
+  "name": "Ugla",
+  "description": "Independent Cardano pool. Running the Rust-based Amaru node for client diversity. Block producer on own hardware, 2 relays.",
+  "ticker": "UGLA",
+  "homepage": "https://nattuglan.github.io/pool/",
+  "extended": "https://raw.githubusercontent.com/nattuglan/pool/main/ext.json"
+}
